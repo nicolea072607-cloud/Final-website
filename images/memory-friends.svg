@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title">
+  <title id="title">Friends together illustration</title>
+  <rect width="900" height="600" fill="#c9d8cd"/>
+  <circle cx="450" cy="520" r="330" fill="#a8c0af"/>
+  <circle cx="295" cy="265" r="105" fill="#e9b88f"/>
+  <circle cx="605" cy="250" r="105" fill="#dba57f"/>
+  <path d="M145 600c15-176 91-252 150-252 68 0 145 79 158 252z" fill="#365f50"/>
+  <path d="M455 600c13-176 90-252 150-252 68 0 145 79 158 252z" fill="#dc755e"/>
+  <path d="M205 265c0-95 45-160 90-160 64 0 105 73 105 160z" fill="#624638"/>
+  <path d="M515 250c0-95 45-160 90-160 64 0 105 73 105 160z" fill="#2e302d"/>
+</svg>

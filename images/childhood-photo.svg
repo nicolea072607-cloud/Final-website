@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Childhood portrait illustration</title>
+  <desc id="desc">A warm illustrated portrait used as a personal childhood photo placeholder.</desc>
+  <rect width="800" height="1000" fill="#dfe8df"/>
+  <circle cx="400" cy="390" r="230" fill="#f4c9a2"/>
+  <path d="M170 390c0-198 100-310 230-310 145 0 238 126 230 316-55-78-126-126-230-126-103 0-174 46-230 120z" fill="#8a593c"/>
+  <circle cx="314" cy="390" r="12" fill="#2d322d"/>
+  <circle cx="486" cy="390" r="12" fill="#2d322d"/>
+  <path d="M343 492c38 34 76 34 114 0" fill="none" stroke="#a85d56" stroke-width="10" stroke-linecap="round"/>
+  <path d="M215 1000V744c0-126 80-226 185-226s185 100 185 226v256z" fill="#dca85d"/>
+  <path d="M400 518v482" stroke="#bd8e48" stroke-width="8"/>
+  <circle cx="400" cy="658" r="18" fill="#f6f3ec"/>
+</svg>

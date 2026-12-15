@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title">
+  <title id="title">Everyday moment illustration</title>
+  <rect width="1200" height="600" fill="#edeee8"/>
+  <rect x="0" y="420" width="1200" height="180" fill="#c4d1c6"/>
+  <rect x="140" y="110" width="920" height="310" rx="8" fill="#faf8f1" stroke="#cbd3cb" stroke-width="8"/>
+  <rect x="200" y="170" width="330" height="190" rx="4" fill="#b9ccbf"/>
+  <circle cx="365" cy="265" r="72" fill="#dc755e"/>
+  <rect x="590" y="180" width="360" height="25" rx="12" fill="#dce3dc"/>
+  <rect x="590" y="230" width="280" height="25" rx="12" fill="#dce3dc"/>
+  <rect x="590" y="280" width="330" height="25" rx="12" fill="#dce3dc"/>
+  <circle cx="520" cy="470" r="54" fill="#dca85d"/>
+</svg>
