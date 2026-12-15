@@ -168,6 +168,7 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
   width: 82%;
   height: 92%;
   object-fit: cover;
+  object-position: center 18%;
   border-radius: 240px 240px 8px 8px;
   box-shadow: 0 24px 60px rgba(31, 66, 51, .12);
 }
