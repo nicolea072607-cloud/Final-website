@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title">
-  <title id="title">Adventure landscape illustration</title>
-  <rect width="900" height="600" fill="#f2d9b5"/>
-  <circle cx="700" cy="145" r="75" fill="#dc755e"/>
-  <path d="M0 430L230 220l160 150 150-210 360 290v150H0z" fill="#8aa591"/>
-  <path d="M0 500l260-210 150 140 160-170 330 240v100H0z" fill="#567765"/>
-  <path d="M390 600c30-120 90-190 150-190 65 0 125 70 155 190z" fill="#dfe8df"/>
-</svg>
