@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A reusable page template for Nicole's personal website.">
+  <title>Page Template | Nicole</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .template-content {
+      max-width: 760px;
+      padding: 48px 0 80px;
+    }
+    .template-content h2 {
+      margin: 0 0 14px;
+      font-family: "Manrope", sans-serif;
+      font-size: 30px;
+      letter-spacing: -.04em;
+    }
+    .template-content p:not(.eyebrow) {
+      color: #59655e;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="Nicole home">
+        <span class="brand-mark">N</span>
+        <span>Nicole</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../interests.html">Interests</a>
+        <a href="../resume.html">Resume</a>
+        <a href="../photos.html">Photos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header" aria-labelledby="page-title">
+      <p class="eyebrow">PAGE TEMPLATE</p>
+      <h1 id="page-title">Your page title</h1>
+      <p>Use this space for a short introduction to the page and the content visitors will find below.</p>
+    </section>
+
+    <section class="template-content" aria-labelledby="content-title">
+      <p class="eyebrow">CONTENT AREA</p>
+      <h2 id="content-title">Add your content here</h2>
+      <p>Replace this sample text with the main content for your page. Keep the shared header, navigation, and footer in place so the new page feels consistent with the rest of the website.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Nicole. All rights reserved.</p>
+    <a href="../index.html">Back to home →</a>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>
